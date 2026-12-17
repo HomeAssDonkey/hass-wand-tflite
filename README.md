@@ -11,7 +11,7 @@ No model is included. Upload your own `model.tflite` from the add-on's web UI.
 [![Open your Home Assistant instance and show the add add-on repository dialog with this repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FA7QG59F2%2Fhass-wand-tflite)
 
 1. Click the button above, or go to **Settings → Add-ons → Add-on Store → ⋮ → Repositories** and add
-   `https://github.com/A7QG59F2/hass-wand-tflite`.
+   `https://github.com/HomeAssDonkey/hass-wand-tflite`.
 2. Install **Wand TFLite Server**, start it, then click **Open Web UI** and upload your model.
 3. In the Magic Caster Wand integration, open **Configure** and set **TFLite Server URL** to:
 
